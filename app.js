@@ -1,26 +1,6 @@
 const events = {
   upcoming: [
-    {
-      title: "Studio Ghibli axşamı: Spirited Away",
-      date: "2 fevral, 19:00",
-      venue: "AzTU Mədəniyyət zalı",
-      description: "Miyazakinin klassik əsəri ilə animasiyanın poetikasını kəşf edirik.",
-      tag: "Animasiya"
-    },
-    {
-      title: "Avropa kinosu: The Great Beauty",
-      date: "9 fevral, 18:30",
-      venue: "AzTU Kitabxanası",
-      description: "Sorrentinonun Roma panoraması üzərindən müasir cəmiyyət satirası.",
-      tag: "Dram"
-    },
-    {
-      title: "Yeni dalğa retrospektivi",
-      date: "16 fevral, 19:15",
-      venue: "AzTU Kinoteatrı",
-      description: "Godard, Truffaut və Vardanın qısa seçməsi ilə müzakirə gecəsi.",
-      tag: "Retrospektiv"
-    }
+   
   ],
   past: [
     {
@@ -164,3 +144,4 @@ function init() {
 }
 
 init();
+
