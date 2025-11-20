@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AzTU Film Klubu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__overlay"></div>
+    <nav class="nav">
+      <div class="logo">AzTU Film Klubu</div>
+      <div class="nav__links">
+        <a href="#upcoming">Gələcək tədbirlər</a>
+        <a href="#past">Keçmiş tədbirlər</a>
+        <a href="#reviews">Rəylər</a>
+      </div>
+    </nav>
+    <div class="hero__content">
+      <p class="eyebrow">Filmlərə həsr olunmuş icma</p>
+      <h1>Birlikdə izləyək, birlikdə müzakirə edək.</h1>
+      <p class="lede">AzTU Film Klubu ilə hər həftə seçilmiş filmlər, müzakirələr və kino həvəskarlarının toplandığı tədbirlərdə sən də iştirak et.</p>
+      <div class="hero__actions">
+        <a class="btn primary" href="#upcoming">Növbəti tədbirlərə bax</a>
+        <a class="btn ghost" href="#reviews">Rəy bildir</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="upcoming" class="section">
+      <div class="section__header">
+        <div>
+          <p class="eyebrow">Təqvim</p>
+          <h2>Gələcək tədbirlər</h2>
+        </div>
+        <p class="hint">Yeni seanslar hər ayın əvvəlində elan olunur.</p>
+      </div>
+      <div id="upcoming-list" class="cards"></div>
+    </section>
+
+    <section id="past" class="section">
+      <div class="section__header">
+        <div>
+          <p class="eyebrow">Arxiv</p>
+          <h2>Keçmiş tədbirlər</h2>
+        </div>
+        <p class="hint">Seansları keçirmişik, sənin fikrin bizim üçün önəmlidir.</p>
+      </div>
+      <div id="past-list" class="cards"></div>
+    </section>
+
+    <section id="reviews" class="section reviews">
+      <div class="section__header">
+        <div>
+          <p class="eyebrow">Rəylər</p>
+          <h2>Təcrübəni paylaş</h2>
+        </div>
+        <p class="hint">Keçmiş tədbirlərdən sonra filmə qiymət ver və rəyini yaz.</p>
+      </div>
+      <div class="reviews__grid">
+        <form id="review-form" class="card form">
+          <div class="field">
+            <label for="event">Tədbir</label>
+            <select id="event" name="event" required>
+              <option value="" disabled selected>Seç</option>
+            </select>
+          </div>
+          <div class="field rating">
+            <label>Qiymət</label>
+            <div class="stars" aria-label="1-5 arası ulduzla qiymətləndir">
+              <button type="button" data-value="1" aria-label="1 ulduz">★</button>
+              <button type="button" data-value="2" aria-label="2 ulduz">★</button>
+              <button type="button" data-value="3" aria-label="3 ulduz">★</button>
+              <button type="button" data-value="4" aria-label="4 ulduz">★</button>
+              <button type="button" data-value="5" aria-label="5 ulduz">★</button>
+            </div>
+            <input type="hidden" id="rating" name="rating" required>
+          </div>
+          <div class="field">
+            <label for="comment">Rəyin</label>
+            <textarea id="comment" name="comment" rows="3" placeholder="Nəyi bəyəndin? Nələri dəyişərdin?" required></textarea>
+          </div>
+          <button type="submit" class="btn primary">Göndər</button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </form>
+        <div class="card list">
+          <div class="list__header">
+            <div>
+              <p class="eyebrow">Son rəylər</p>
+              <h3>İcma fikirləri</h3>
+            </div>
+            <span class="pill" id="review-count">0 rəy</span>
+          </div>
+          <div id="review-list" class="list__items"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__content">
+      <div>
+        <div class="logo">AzTU Film Klubu</div>
+        <p>Yeni filmlər, dost mühit və ilhamlandıran müzakirələr.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#upcoming">Tədbirlər</a>
+        <a href="#reviews">Rəylər</a>
+        <a href="mailto:filmklub@aztu.edu.az">Əlaqə</a>
+      </div>
+    </div>
+    <p class="footer__note">© 2024 AzTU Film Klubu. Bütün hüquqlar qorunur.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
